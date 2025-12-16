@@ -109,16 +109,9 @@ AI reads content, extracts medicine info
 
 CureBot returns a clean, user-friendly response
 
-📡 API Endpoints
-1️⃣ WebSocket Endpoint
-wss://your-render-url/ws
-
-2️⃣ Image Analysis Endpoint
-POST https://your-render-url/analyze-image
-
 🧪 Local Development Setup
 1. Clone Repository
-git clone https://github.com/akarsh277/CureBot.git
+git clone https://github.com/Nikitha2328/CureBot.git
 cd CureBot
 
 2. Install Dependencies
@@ -146,7 +139,7 @@ Offline basic medical help using browser storage
 
 👤 Developer
 
-Akarsh Vijjapu
+Balasadi Nikitha Mahalakshmi
 B.Tech CSE
 Pragati Engineering College
 Passionate about Full-Stack Development, AI, and real-world problem solving.

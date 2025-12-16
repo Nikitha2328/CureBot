@@ -111,7 +111,7 @@ CureBot returns a clean, user-friendly response
 
 🧪 Local Development Setup
 1. Clone Repository
-git clone https://github.com/Nikitha2328/CureBot.git
+git clone https://github.com/nikitha2328/CureBot.git
 cd CureBot
 
 2. Install Dependencies
